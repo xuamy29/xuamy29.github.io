@@ -47,7 +47,7 @@ nav ul { display: flex; gap: 28px; list-style: none; }
 
 /* Page header (Projects, About, etc.) */
 .page-header {
-  padding: 96px 0 80px;;
+  padding: 80px 0 64px;;
 }
 .page-header h1 {
   font-size: clamp(2rem, 4vw, 3rem);
