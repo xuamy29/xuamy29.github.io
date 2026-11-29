@@ -1,0 +1,136 @@
+/* project.css: extra styles for project detail pages.
+   Load it AFTER style.css so it can reuse your variables (--accent, --muted, --card). */
+
+.project {
+  --rule: #e5e5ea;
+  --measure: 40rem;
+}
+
+/* Header */
+.project .project-header { padding: 64px 0 24px; }
+.project .project-header h1 {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+.project .project-lede {
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  line-height: 1.5;
+  max-width: 36rem;
+  color: var(--muted, #6b6b70);
+}
+
+/* Key facts under the title */
+.project .project-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px 36px;
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--rule);
+}
+.project .project-meta dt { font-size: .85rem; color: var(--muted, #6b6b70); margin-bottom: 2px; }
+.project .project-meta dd { font-weight: 600; line-height: 1.4; }
+
+/* Figures */
+.project figure { margin: 0; }
+.project figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: var(--card, #f5f5f7);
+}
+.project figcaption {
+  margin-top: 10px;
+  font-size: .85rem;
+  line-height: 1.4;
+  color: var(--muted, #6b6b70);
+}
+.project .project-hero { margin: 24px 0 0; }
+.project .project-hero img { max-height: 560px; object-fit: cover; }
+
+/* At-a-glance row */
+.project .glance {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 32px;
+  padding: 56px 0;
+}
+.project .glance > div { border-top: 3px solid var(--accent, #4e2a84); padding-top: 16px; }
+.project .glance h2 { font-size: 1.1rem; margin-bottom: 8px; }
+.project .glance p { color: var(--text, #1c1c1e); }
+
+/* Sections */
+.project .section { padding: 56px 0; border-top: 1px solid var(--rule); }
+.project .section > h2 {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  line-height: 1.15;
+  margin-bottom: 24px;
+}
+.project .section h3 { font-size: 1.1rem; margin: 28px 0 10px; }
+.project .prose { max-width: var(--measure); }
+.project .prose p + p { margin-top: 16px; }
+.project .prose ul { padding-left: 1.2rem; }
+.project .prose li { margin-bottom: 8px; }
+.project .prose li:last-child { margin-bottom: 0; }
+
+/* Quote */
+.project blockquote {
+  max-width: var(--measure);
+  margin: 28px 0 0;
+  padding-left: 20px;
+  border-left: 3px solid var(--accent, #4e2a84);
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+.project blockquote cite { display: block; margin-top: 8px; font-size: .85rem; font-style: normal; color: var(--muted, #6b6b70); }
+
+/* Text next to a figure */
+.project .split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+.project .split + .split,
+.project .prose + figure,
+.project figure + .prose,
+.project .split + figure,
+.project figure + figure { margin-top: 40px; }
+
+/* Two figures side by side */
+.project .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+/* Definition-style lists (requirements, components) */
+.project .defs {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 28px 48px;
+}
+.project .defs dt { font-weight: 600; margin-bottom: 4px; }
+.project .defs dd { color: var(--muted, #6b6b70); }
+
+/* Real sequence: numbered steps */
+.project .steps { max-width: var(--measure); padding-left: 1.4rem; }
+.project .steps li { margin-bottom: 10px; padding-left: 6px; }
+.project .steps li::marker { color: var(--accent, #4e2a84); font-weight: 700; }
+
+/* Open placeholders you should fill in */
+.project .fill-in {
+  background: #fff7d6;
+  border-radius: 4px;
+  padding: 0 4px;
+}
+
+/* Bottom navigation */
+.project .project-nav { padding: 48px 0 72px; border-top: 1px solid var(--rule); }
+
+nav a.active { font-weight: 600; text-decoration: underline; }
+
+@media (max-width: 760px) {
+  .project .project-header { padding: 40px 0 16px; }
+  .project .split { grid-template-columns: 1fr; gap: 24px; }
+  .project .pair { grid-template-columns: 1fr; }
+  .project .section, .project .glance { padding: 40px 0; }
+}
