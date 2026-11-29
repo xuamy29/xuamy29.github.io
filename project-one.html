@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UniMouse | Amy Xu</title>
+  <meta name="description" content="UniMouse: a magnetic drawing guide that helps students with limited grip strength make their own marks. Biomedical engineering project by Amy Xu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <a href="index.html"><strong>Amy Xu</strong></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container project">
+
+    <header class="project-header">
+      <h1>UniMouse</h1>
+      <p class="project-lede">A magnetic drawing guide that helps students with limited grip strength make their own marks, without an adult guiding their hand.</p>
+
+      <dl class="project-meta">
+        <div>
+          <dt>My role</dt>
+          <dd><span class="fill-in">[Your role in a few words, e.g. user research, testing, prototyping]</span></dd>
+        </div>
+        <div>
+          <dt>Team</dt>
+          <dd>Amy Xu, Eunseo Lim, Robert Kalun, Thomas Preckel</dd>
+        </div>
+        <div>
+          <dt>Partners</dt>
+          <dd>Ms. Meredith Gipple (art teacher) and Elena Garfield (occupational therapist), Park School, Evanston</dd>
+        </div>
+        <div>
+          <dt>Course and timeline</dt>
+          <dd>Design Thinking and Communication (DTC 1), Northwestern University, January to March 2026</dd>
+        </div>
+      </dl>
+    </header>
+
+    <figure class="project-hero">
+      <img src="images/unimouse/hero.jpg" alt="The purple 3D-printed UniMouse resting on a table with a black marker held in its tool holder">
+      <figcaption>The final UniMouse prototype, 3D printed in PLA, with a marker in the flexible tool holder.</figcaption>
+    </figure>
+
+    <section class="glance" aria-label="Summary">
+      <div>
+        <h2>The problem</h2>
+        <p>Students at Park School, a public school for ages 3 to 22 with complex physical needs, often can’t grip, steady, or aim standard art tools. Most adaptive tools only help with grip, so aides end up guiding the student’s hand.</p>
+      </div>
+      <div>
+        <h2>The solution</h2>
+        <p>A palm-sized, mouse-shaped guide holds the marker or pencil. A removable magnet inside pulls it toward a metal-backed clipboard, so students steer with their whole hand instead of pinching and pressing.</p>
+      </div>
+      <div>
+        <h2>Where it stands</h2>
+        <p>We tested early mockups with students, a teacher, and an occupational therapist, then built a 3D-printed prototype. Magnetic stabilization worked well. Keeping the marker secure is the main open problem.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Context</h2>
+      <div class="prose">
+        <p>Park School, part of Evanston’s District 65, serves students with a wide range of disabilities, including cerebral palsy, autism spectrum disorder, and apraxia. Many students are nonverbal. Low muscle tone makes it hard to hold a grip, and spasticity makes movement stiff or jerky.</p>
+        <p>Art class runs about 40 minutes, with roughly one aide per student. Aides often use a “hand-under-hand” technique, which supports participation but can weaken a student’s sense of ownership over the work. Our partners asked for a tool that lets students start and steer their own marks.</p>
+      </div>
+      <blockquote>
+        Design a tool that enables users with limited hand strength or dexterity to reliably guide and control various art instruments, reducing wrist-related instability and allowing strain-free use on a paper canvas.
+        <cite>Our mission statement</cite>
+      </blockquote>
+    </section>
+
+    <section class="section">
+      <h2>Research</h2>
+      <div class="split">
+        <div class="prose">
+          <p>We used three sources, so the design would come from how students actually work rather than from assumptions.</p>
+          <ul>
+            <li><strong>Secondary research</strong> on the physical limitations that affect art-making (fine motor control, muscle tone, sensory processing, visual-perceptual skills) and on existing tools such as foam grips, T-shaped grips, finger sponges, bendable utensils, and tempera paint sticks.</li>
+            <li><strong>Classroom observation</strong> using the AEIOU framework (actions, environments, interactions, objects, users). Because many students are nonverbal, watching was essential. We photographed hands and objects only, not faces.</li>
+            <li><strong>A partner interview</strong> with the art teacher about classroom structure, hygiene and safety, student habits, and long-term independence.</li>
+          </ul>
+        </div>
+        <div class="prose">
+          <h3 style="margin-top:0">What we found</h3>
+          <ul>
+            <li>Existing tools focus on grip. None addressed wrist position, pressure control, or independence.</li>
+            <li>Students drop tools, press too hard or too lightly, and often put objects in their mouths, so safety and washability matter.</li>
+            <li>Many students work on angled tilt boards that line up with eye-gaze communication devices, so the design had to work with them.</li>
+            <li>Students prefer smooth, dry surfaces and avoid sticky or slimy textures.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Requirements</h2>
+      <dl class="defs">
+        <div>
+          <dt>Safe</dt>
+          <dd>Non-toxic materials, no sharp edges, and no small detachable parts that could be a choking hazard.</dd>
+        </div>
+        <div>
+          <dt>Hygienic</dt>
+          <dd>Washable and easy to wipe down between students, with a target of cleaning in under a minute.</dd>
+        </div>
+        <div>
+          <dt>Low grip strength</dt>
+          <dd>Usable with a whole-hand, fist, or palm grip, with a target of 15 N of grip force or less.</dd>
+        </div>
+        <div>
+          <dt>Directional control</dt>
+          <dd>Stabilizes the wrist and hand against involuntary movement and keeps the tool pointed at the paper.</dd>
+        </div>
+        <div>
+          <dt>Independent</dt>
+          <dd>Lets students start and guide their own marks with little physical help from an aide.</dd>
+        </div>
+        <div>
+          <dt>Modular</dt>
+          <dd>Holds markers, pencils, and other tools of different diameters, so one device covers many activities.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section">
+      <h2>From sketch to prototype</h2>
+      <div class="split">
+        <div class="prose">
+          <p>Our first idea was a non-uniform magnetic field: a helper would move a magnet under the board to pull the student’s device along. Testing showed that the device’s stability fluctuated and that the setup limited the student’s movement. We switched to a uniform magnetic pull between the tool and a metal board, which feels predictable and keeps control in the student’s hand.</p>
+        </div>
+        <figure>
+          <img src="images/unimouse/early-sketch.jpg" alt="Hand-drawn sketch of a helper guiding a student’s device with a magnet from beneath a tilted board">
+          <figcaption>Early concept sketch: a helper guiding the device from underneath the board.</figcaption>
+        </figure>
+      </div>
+
+      <div class="pair" style="margin-top:40px">
+        <figure>
+          <img src="images/unimouse/mockup-v1.jpg" alt="Mockup 1.2: a clay mouse with a vertical handle, a flat metal sheet with velcro dots, and the underside of the mouse with a plastic sheet">
+          <figcaption>Mockup 1.2: a clay body with a vertical handle, a metal sheet velcroed to the tilt board, and a plastic sheet under the base to reduce friction.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/unimouse/mockup-v2.jpg" alt="Mockup 2.0: a duct-tape and plastic-cup body with a wooden grip handle and removable magnets">
+          <figcaption>Mockup 2.0: a lighter duct-tape and plastic-cup body, a wooden handle, and removable magnets.</figcaption>
+        </figure>
+      </div>
+
+      <h3>Testing at Park School</h3>
+      <div class="split">
+        <div class="prose">
+          <p>Eunseo and I took both mockups to Park School. Two students tried them with hand-over-hand support from the occupational therapist and the art teacher, and we collected feedback from all four people.</p>
+          <p><strong>What we saw</strong></p>
+          <ul>
+            <li>Grip varies by student. One gripped easily, while another naturally held her palm facing up and kept tipping the mouse over by its handle.</li>
+            <li>The vertical handle was unintuitive. Students tried to grab the marker itself, and one student’s wrist hit the handle during horizontal strokes.</li>
+            <li>The marker was not secure. It sometimes fell out, and marks came out faint in some places and bold in others.</li>
+            <li>The teacher and therapist pointed to the exposed magnets as a safety concern.</li>
+            <li>The magnetic stabilization idea itself was promising.</li>
+          </ul>
+        </div>
+        <div class="prose">
+          <p><strong>What we changed</strong></p>
+          <ul>
+            <li>Removed the vertical handle and redesigned the body as a low, curved mouse for palm and whole-hand grips.</li>
+            <li>Enclosed the magnet in a compartment with a snap-on lid, like a battery cover.</li>
+            <li>Added a flexible tool insert that holds different tools and lets you slide the tip in or out.</li>
+            <li>Simplified the mechanism, since the earlier version was more complicated than students needed.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>The final design</h2>
+      <figure>
+        <img src="images/unimouse/prototype-views.jpg" alt="Four views of the 3D-printed UniMouse prototype, including the magnet compartment and a marker in the tool holder">
+        <figcaption>Views of the 3D-printed prototype, including the magnet compartment on the underside.</figcaption>
+      </figure>
+
+      <dl class="defs" style="margin-top:40px">
+        <div>
+          <dt>Ergonomic mouse base</dt>
+          <dd>A curved, wider-at-the-back shape gives a large surface for the whole hand or palm. Students don’t have to grip tightly, and a supported palm helps steady small movements.</dd>
+        </div>
+        <div>
+          <dt>Magnetic stabilization</dt>
+          <dd>A magnet in the base pulls the tool toward the board. This offloads the downward pressure students would otherwise need to apply, so they can focus on direction.</dd>
+        </div>
+        <div>
+          <dt>Removable magnet slot</dt>
+          <dd>Adults open the lid, add or remove the magnet, and snap it shut. The device still works without the magnet, so an aide can choose how much stabilization a student gets.</dd>
+        </div>
+        <div>
+          <dt>Flexible tool insert</dt>
+          <dd>Holds pencils, markers, and wide markers without a fixed-size hole, and the tool can be slid forward or back without removing it.</dd>
+        </div>
+        <div>
+          <dt>Magnetic clipboard</dt>
+          <dd>A metal-backed clipboard with two clips keeps the paper from shifting, and velcro on the back attaches it to the tilt boards Park School already uses.</dd>
+        </div>
+        <div>
+          <dt>Materials</dt>
+          <dd>The prototype is 3D printed in PLA. For production we recommend a polypropylene body for moisture resistance and easy cleaning, and an ABS base for impact strength.</dd>
+        </div>
+      </dl>
+
+      <div class="split" style="margin-top:40px">
+        <figure>
+          <img src="images/unimouse/tool-insert.jpg" alt="The UniMouse holding a pencil, a marker, and a wide marker, with a sample scribble on paper">
+          <figcaption>The flexible insert holding a pencil, a marker, and a wide marker.</figcaption>
+        </figure>
+        <figure>
+          <img src="images/unimouse/clipboard.jpg" alt="Front and back of the metal clipboard, with two clips on the front and velcro strips on the back">
+          <figcaption>The clipboard: metal surface and clips on the front, velcro strips on the back for the tilt board.</figcaption>
+        </figure>
+      </div>
+
+      <h3>Safety by design</h3>
+      <div class="prose">
+        <p>Swallowed magnets are a serious hazard, and small magnets can look like candy or crackers to a student. The lid keeps the magnet inside a closed compartment that only adults open. The rest of the device has no small loose parts, and the smooth, wipeable surface suits students who dislike sticky textures.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>How it works</h2>
+      <div class="split">
+        <ol class="steps">
+          <li>Take the lid off the underside.</li>
+          <li>Slide the magnet into the slot.</li>
+          <li>Snap the lid back on.</li>
+          <li>Insert the art tool into the flexible holder and set its length so the tip lightly touches the board.</li>
+          <li>Place the UniMouse on the magnetic board.</li>
+          <li>Rest a hand flat on the mouse and draw by moving the hand.</li>
+        </ol>
+        <div class="pair" style="grid-template-columns:1fr 1fr">
+          <figure>
+            <img src="images/unimouse/step-lid.jpg" alt="Hands removing the lid from the underside of the UniMouse">
+            <figcaption>Removing the lid.</figcaption>
+          </figure>
+          <figure>
+            <img src="images/unimouse/step-magnet.jpg" alt="Hands sliding the magnet into the slot on the underside of the UniMouse">
+            <figcaption>Inserting the magnet.</figcaption>
+          </figure>
+        </div>
+      </div>
+      <figure>
+        <img src="images/unimouse/use-sequence.jpg" alt="Illustrated six-step guide showing how to set up and use the UniMouse on the clipboard">
+        <figcaption>Step-by-step use guide we made for teachers and aides.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section">
+      <h2>What’s next</h2>
+      <div class="prose">
+        <ul>
+          <li><strong>Hold the tool more securely.</strong> Placing a marker at exactly the right height takes a few tries. Too high and it doesn’t touch the paper, too low and it pops out when the mouse moves, especially for thicker tools. An adjustable, removable strap around the insert is the first fix we would test.</li>
+          <li><strong>Widen the range of magnetic strength.</strong> The current prototype has a gap between moderate and light settings. A full range would let the tool adapt to every student.</li>
+          <li><strong>Measure it.</strong> Our testing was qualitative with two students. Grip force and fatigue still need to be measured, along with durability over repeated classroom use.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>My contribution and what I learned</h2>
+      <div class="prose">
+        <p>Eunseo and I ran the mockup testing and interviews at Park School.</p>
+        <p class="fill-in">[Add 2 to 4 sentences on what you personally did, e.g. research, CAD, prototyping, testing, the use guide illustrations, writing sections of the report.]</p>
+        <p class="fill-in">[Add 2 to 3 sentences on what you learned, e.g. designing with users who can’t tell you what they need, or how testing changed the design.]</p>
+      </div>
+    </section>
+
+    <div class="project-nav">
+      <a href="projects.html">Back to projects</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <a href="mailto:amyxu2029@u.northwestern.edu">Email</a> ·
+      <a href="https://linkedin.com/in/amy-rui-xu">LinkedIn</a> ·
+      <a href="supporting_docs/AmyXu-Resume.pdf">Resume</a>
+    </div>
+  </footer>
+</body>
+</html>
