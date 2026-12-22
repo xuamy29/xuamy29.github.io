@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unde-feet-ed | Amy Xu</title>
+  <meta name="description" content="Unde-feet-ed: a 3D-printed PLA prosthetic foot with a solid heel and a lightweight truss toward the toes. BME 271 project by Amy Xu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="project.css">
+</head>
+<body>
+  <nav>
+    <div class="container">
+      <a href="index.html"><strong>Amy Xu</strong></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container project">
+
+    <header class="project-header">
+      <h1>Unde-feet-ed</h1>
+      <p class="project-lede">A 3D-printed prosthetic foot with a solid heel and a lightweight truss toward the toes, tested under load.</p>
+
+      <dl class="project-meta">
+        <div>
+          <dt>My role</dt>
+          <dd>Design, CAD, and build</dd>
+        </div>
+        <div>
+          <dt>Team</dt>
+          <dd>Team of six</dd>
+        </div>
+        <div>
+          <dt>Course</dt>
+          <dd>BME 271, Northwestern University, Fall 2026</dd>
+        </div>
+      </dl>
+    </header>
+
+    <figure class="project-hero">
+      <img src="images/foot/hero.jpg" alt="SolidWorks render of the blue Unde-feet-ed prosthetic foot, with a tall heel and ankle block tapering toward the toes">
+    </figure>
+
+    <section class="glance" aria-label="Summary">
+      <div>
+        <h2>The challenge</h2>
+        <p>Design a 3D-printed PLA prosthetic foot, 8 to 10 inches long, that supports loads from 7 kg to 51 kg with less than 1 cm of deflection.</p>
+      </div>
+      <div>
+        <h2>The design</h2>
+        <p>A single-piece foot with a solid heel and ankle where stress is highest, and thinning triangular ribs toward the toes to save material.</p>
+      </div>
+      <div>
+        <h2>The result</h2>
+        <p>It stayed within the 1 cm limit up to 35 kg and never broke, even at 51 kg.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>The design</h2>
+      <div class="pair">
+        <figure>
+          <img src="images/foot/section-heel.jpg" alt="Cross-section of the foot showing the solid heel and ankle region">
+          <figcaption>Solid heel and ankle</figcaption>
+        </figure>
+        <figure>
+          <img src="images/foot/section-toes.jpg" alt="Cross-section of the foot showing the triangular ribs under the arch and toes">
+          <figcaption>Ribbed arch and toes</figcaption>
+        </figure>
+      </div>
+
+      <dl class="defs" style="margin-top:40px">
+        <div>
+          <dt>Solid heel and ankle</dt>
+          <dd>70% infill where we expected the most stress, with solid material for the screws to anchor into.</dd>
+        </div>
+        <div>
+          <dt>Ribbed arch and toes</dt>
+          <dd>Triangular ribs that thin toward the toes give stiffness with less mass.</dd>
+        </div>
+        <div>
+          <dt>Mounting block</dt>
+          <dd>Four 40 mm M6 screws attach the test adapter. Longer screws suit tension loads and add little weight.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section">
+      <h2>Results</h2>
+      <figure>
+        <img src="images/foot/deflection-chart.png" alt="Line chart of deflection versus load from 7 to 51 kg. Measured deflection rises to 17 mm and crosses the 10 mm limit near 39 kg, while predicted deflection stays below 1 mm.">
+        <figcaption>Measured and predicted deflection, relative to the 7 kg starting load.</figcaption>
+      </figure>
+      <div class="prose" style="margin-top:28px">
+        <p>Our team loaded the foot from 7 kg to 51 kg. Deflection stayed at or under 0.8 cm through 35 kg, passed the 1 cm limit at 39 kg, and reached 1.7 cm at 51 kg, with no fracture.</p>
+        <p>Our hand calculations predicted much less deflection than we measured. We believe the test setup caused most of the gap, especially the foot sliding on the incline, and our calculations were based on an earlier mockup. Next time we would match the calculations to the final dimensions and test the rig first.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>My contribution</h2>
+      <div class="prose">
+        <ul>
+          <li><strong>Design:</strong> developed the concept of a solid heel and ankle that thins into a ribbed structure toward the toes.</li>
+          <li><strong>CAD:</strong> modeled the foot in SolidWorks, including the outer profile, shell, ribs, mounting block, and screw holes.</li>
+          <li><strong>Build:</strong> built the prototype, 3D printed in PLA with holes for the four-screw test adapter.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="project-nav">
+      <a href="projects.html">Back to projects</a>
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <a href="mailto:amyxu2029@u.northwestern.edu">Email</a> ·
+      <a href="https://linkedin.com/in/amy-rui-xu">LinkedIn</a> ·
+      <a href="supporting_docs/AmyXu-Resume.pdf">Resume</a>
+    </div>
+  </footer>
+</body>
+</html>
